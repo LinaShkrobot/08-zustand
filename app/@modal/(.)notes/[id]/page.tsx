@@ -20,8 +20,6 @@ export default async function InterceptedNotePage({ params }: Props) {
     queryFn: () => fetchNoteById(id),
   });
 
-  console.log(222222);
-
   return (
     <HydrationBoundary state={dehydrate(queryClient)}>
       <NotePreviewClient id={id} />
